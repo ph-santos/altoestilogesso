@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-br">
   <head>
     <meta charset="UTF-8" />
@@ -110,6 +110,36 @@
         <div id="resultado" class="resultado-orcamento"></div>
       </section>
 
+      <section class="agendamento" id="agendamento">
+        <h1>Agende uma Visita</h1>
+        <p>Escolha um dia e horário para orçamento presencial.</p>
+
+        <form id="formAgendamento">
+          <label for="nome">Nome:</label>
+          <input type="text" id="nome" placeholder="Seu nome" required />
+
+          <label for="telefone">Telefone:</label>
+          <input type="text" id="telefone" placeholder="Seu WhatsApp" required />
+
+          <label for="data">Data:</label>
+          <input type="date" id="data" required />
+
+          <label for="hora">Horário:</label>
+          <input type="time" id="hora" required />
+
+          <label for="servico">Tipo de serviço:</label>
+          <select id="servico" required>
+            <option value="">Selecione</option>
+            <option value="forro de gesso">Forro de gesso</option>
+            <option value="sanca">Sanca</option>
+            <option value="moldura">Moldura</option>
+            <option value="bandeja de luz">Bandeja de luz</option>
+          </select>
+
+          <button type="submit">Agendar pelo WhatsApp</button>
+        </form>
+      </section>
+
       <section class="qualidade" id="qualidade">
         <div class="qualidade-item">
           <h2>Qualidade</h2>
@@ -178,5 +208,6 @@
     <script src="./assets/js/menu.js"></script>
     <script src="./assets/js/orcamento.js"></script>
     <script src="https://kit.fontawesome.com/998c60ef77.js" crossorigin="anonymous"></script>
+    <script src="./assets/js/agendamento.js"></script>
   </body>
 </html>
