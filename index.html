@@ -1,53 +1,82 @@
 <!doctype html>
 <html lang="pt-br">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
-    <title>AltoEstiloGesso</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <div class="superinfo-bg">
-      <div class="superinfo">
-        <p>Seg / Sex - 07:00 às 17:00</p>
-        <a href="tel:+5527999703158">+55 27 99970-3158</a>
-        <p>R. Rio de Janeiro, 219 - Jardim Limoeirio - Serra - ES</p>
-      </div>
-    </div>
 
-    <header class="menu-bg">
-      <section class="menu">
-        <div class="menu-logo">
-          <img src="./assets/img/logo.jpg" alt="Logo da Alto Estilo Gesso e Decorações" />
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+  <title>AltoEstiloGesso</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="superinfo-bg">
+    <div class="superinfo">
+      <p>Seg / Sex - 07:00 às 17:00</p>
+      <a href="tel:+5527999703158">+55 27 99970-3158</a>
+      <p>R. Rio de Janeiro, 219 - Jardim Limoeirio - Serra - ES</p>
+    </div>
+  </div>
+
+  <header class="menu-bg">
+    <section class="menu">
+      <div class="menu-logo">
+        <img src="./assets/img/logo.jpg" alt="Logo da Alto Estilo Gesso e Decorações" />
+      </div>
+
+      <nav id="nav">
+        <button id="btn-mobile">
+          <span id="hamburger"></span>
+        </button>
+        <ul id="menu-list">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#qualidade">Qualidade</a></li>
+          <li class="dark-theme-wrapper">
+            <div class="dark-theme">
+              <input type="checkbox" class="checkbox" id="chk" />
+              <label class="label" for="chk">
+                <i class="fas fa-moon"></i>
+                <i class="fas fa-sun"></i>
+                <div class="ball"></div>
+              </label>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </section>
+  </header>
+
+  <main class="white" id="main">
+    <main class="white" id="main">
+      <section class="hero">
+        <div class="hero-content">
+          <span class="hero-tag">ALTO ESTILO GESSO & DECORAÇÕES</span>
+
+          <h1>Transformamos ambientes com elegância e qualidade.</h1>
+
+          <p>
+            Projetos e acabamentos em gesso feitos com dedicação,
+            experiência e atenção a cada detalhe.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#servicos" class="hero-btn hero-btn-primary">
+              Conheça nossos serviços
+            </a>
+
+            <a href="https://api.whatsapp.com/send?phone=5527999703158" target="_blank"
+              class="hero-btn hero-btn-secondary">
+              Solicite um orçamento
+            </a>
+          </div>
         </div>
 
-        <nav id="nav">
-          <button id="btn-mobile">
-            <span id="hamburger"></span>
-          </button>
-          <ul id="menu-list">
-            <li><a href="#sobre">Sobre</a></li>
-            <li><a href="#servicos">Serviços</a></li>
-            <li><a href="#qualidade">Qualidade</a></li>
-            <li class="dark-theme-wrapper">
-              <div class="dark-theme">
-                <input type="checkbox" class="checkbox" id="chk" />
-                <label class="label" for="chk">
-                  <i class="fas fa-moon"></i>
-                  <i class="fas fa-sun"></i>
-                  <div class="ball"></div>
-                </label>
-              </div>
-            </li>
-          </ul>
-        </nav>
+        <div class="hero-image">
+          <img src="./assets/img/fabrica1.jpg" alt="Estrutura e trabalho da Alto Estilo Gesso" />
+        </div>
       </section>
-    </header>
-
-    <main class="white" id="main">
-      <h1 class="introducao">Projetos e Molduras em Geral</h1>
 
       <section class="sobre" id="sobre">
         <div class="sobre-info">
@@ -172,11 +201,7 @@
 
         <form action="https://api.staticforms.xyz/submit" method="post">
           <input type="hidden" name="accessKey" value="6bfa94b8-93c3-4dd2-86dc-98b51018f35b" />
-          <input
-            type="hidden"
-            name="redirectTo"
-            value="https://ph-santos.github.io/site_altoestilogesso/"
-          />
+          <input type="hidden" name="redirectTo" value="https://ph-santos.github.io/site_altoestilogesso/" />
 
           <label for="name">Nome:</label>
           <input type="text" name="name" id="name" placeholder="Seu Nome" />
@@ -195,11 +220,8 @@
       <p>Alto Estilo Gesso & Decorações © Todos os direitos reservados.</p>
     </footer>
 
-    <a
-      href="https://api.whatsapp.com/send?phone=5527999703158&text=Ol%C3%A1,%20tudo%20bem?%20Quero%20fazer%20um%20or%C3%A7amento!"
-      class="btn-whatssapp"
-      target="_blank"
-    >
+    <a href="https://api.whatsapp.com/send?phone=5527999703158&text=Ol%C3%A1,%20tudo%20bem?%20Quero%20fazer%20um%20or%C3%A7amento!"
+      class="btn-whatssapp" target="_blank">
       <img src="./assets/img/whatssapp.svg" alt="Botão whatssapp" />
       <span class="tooltip-text">Mande uma mensagem</span>
     </a>
@@ -209,5 +231,6 @@
     <script src="./assets/js/orcamento.js"></script>
     <script src="https://kit.fontawesome.com/998c60ef77.js" crossorigin="anonymous"></script>
     <script src="./assets/js/agendamento.js"></script>
-  </body>
+</body>
+
 </html>
