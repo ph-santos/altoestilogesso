@@ -112,50 +112,64 @@ nav a:hover {
   position: absolute;
 }
 
+
+/* Botão de alternância de tema */
+
+
+/* Botão de alternância de tema */
+
 .dark-theme {
-  margin: 0px 20px 10px 10px;
+  display: flex;
+  align-items: center;
+  margin: 0 20px 0 10px;
+}
+
+.checkbox {
+  display: none;
 }
 
 .label {
-  background-color: #111;
+  background-color: #172D50;
   border-radius: 50px;
   cursor: pointer;
   display: flex;
-  justify-content: space-between;
   align-items: center;
-
-  padding: 5px;
   position: relative;
-  height: 21px;
-  width: 44px;
-  transform: scale(1.5);
+  height: 32px;
+  width: 62px;
+  padding: 4px;
 }
 
 .label .ball {
-  background-color: #fff;
+  background-color: #FFFFFF;
   border-radius: 50%;
   position: absolute;
-  top: 2px;
-  left: 2px;
-  height: 17px;
-  width: 17px;
-  transform: translateX(0px);
-  transition: transform 0.2s linear;
+  top: 4px;
+  left: 4px;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.25s linear;
+}
+
+.label .ball::before {
+  content: "☀";
+  color: #E69B24;
+  font-size: 17px;
 }
 
 .checkbox:checked+.label .ball {
-  transform: translateX(24px);
+  transform: translateX(30px);
 }
 
-.fa-moon {
-  color: #f1c40f;
-  font-size: 12px;
+.checkbox:checked+.label .ball::before {
+  content: "☾";
+  color: #172D50;
 }
 
-.fa-sun {
-  color: #f39c12;
-  font-size: 12px;
-}
+
 
 #btn-mobile {
   display: none;
@@ -281,106 +295,6 @@ main {
   transition: background 0.2s linear;
 }
 
-/* Sobre */
-
-/*.sobre {
-  border-top: 2px solid #2c70ff;
-  border-bottom: 2px solid #2c70ff;
-  max-width: 960px;
-  margin: 0 auto;
-  padding: 60px 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.sobre-info {
-  flex: 2 1 300px;
-  margin: 0 10px;
-}
-
-.sobre-info h1 {
-  font-size: 3em;
-  margin-bottom: 0.5em;
-}
-
-.sobre-info p {
-  font-size: 1.25em;
-  line-height: 1.4;
-  margin-bottom: 1em;
-  color: #7c7c7c;
-}
-
-.sobre-img {
-  flex: 1 1 360px;
-  margin: 0 10px;
-}
-
-.sobre-img img {
-  border-radius: 10px;
-}*/
-
-/* Serviços */
-
-.servicos {
-  max-width: 960px;
-  margin: 60px auto;
-}
-
-.servicos h1 {
-  font-size: 3em;
-  margin: 0 10px 60px 10px;
-  text-align: center;
-}
-
-.servicos-container {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-end;
-}
-
-.servicos-item {
-  flex: 1 1 175px;
-  margin: 10px;
-}
-
-.servicos-item h2 {
-  font-size: 3em;
-  color: #a4a4a4;
-  background-color: #f7f7f7;
-  padding: 60px 20px;
-}
-
-/* Preço */
-
-.itens {
-  background-color: #f7f7f7;
-  padding: 60px;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-end;
-}
-
-.item {
-  min-width: 260px;
-  flex: 1;
-  border: 4px solid white;
-  padding: 20px;
-  margin: 10px;
-}
-
-.item h2 {
-  font-size: 3em;
-  color: #a4a4a4;
-  text-align: center;
-  margin-top: 20px;
-  margin-bottom: 20px;
-  border-bottom: 4px solid white;
-}
-
-.item img {
-  border-radius: 5px;
-}
 
 @media (max-width: 800px) {
   .itens {
@@ -535,9 +449,9 @@ main.dark {
   color: white;
 }
 
-main.dark .sobre .sobre-info p {
+/*main.dark .sobre .sobre-info p {
   color: rgb(202, 202, 202);
-}
+}*/
 
 main.dark .qualidade .qualidade-item p {
   color: rgb(202, 202, 202);
@@ -1102,6 +1016,225 @@ main.dark .sobre-info p {
   color: #d1d5db;
 }
 
+
+/* =================================
+   CORREÇÃO DO TEMA ESCURO
+================================= */
+
+main.white.dark {
+  background-color: #101c2e !important;
+  color: #f1f5f9;
+}
+
+/* Hero */
+
+main.dark .hero-content h1 {
+  color: #f1f5f9;
+}
+
+main.dark .hero-content p {
+  color: #cbd5e1;
+}
+
+/* Sobre */
+
+main.dark .sobre-info h1 {
+  color: #f1f5f9;
+}
+
+main.dark .sobre-info p {
+  color: #cbd5e1;
+}
+
+
+
+/* Cabeçalho no tema escuro */
+
+body:has(main.dark) .menu-bg {
+  background-color: #101c2e;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.25);
+}
+
+body:has(main.dark) .menu a {
+  color: #f1f5f9;
+}
+
+body:has(main.dark) nav a:hover {
+  color: #8dbce8;
+}
+
+body:has(main.dark) #btn-mobile {
+  color: #ffffff;
+}
+
+
+/* =================================
+   SEÇÃO SERVIÇOS - NOVO VISUAL
+================================= */
+
+/* Título da seção */
+
+.servicos {
+  max-width: 1160px;
+  margin: 70px auto 25px;
+  padding: 0 30px;
+}
+
+.servicos h1 {
+  font-size: clamp(2rem, 4vw, 2.7rem);
+  color: var(--azul-escuro);
+  text-align: center;
+  margin: 0;
+}
+
+.servicos h1::after {
+  content: "";
+  display: block;
+  width: 65px;
+  height: 4px;
+  background-color: var(--azul-principal);
+  border-radius: 5px;
+  margin: 16px auto 0;
+}
+
+/* Cards de serviços */
+
+.itens {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 25px 30px 75px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  background-color: var(--fundo-claro);
+}
+
+.item {
+  min-width: 0;
+  margin: 0;
+  padding: 18px;
+  background-color: var(--branco);
+  border: none;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(23, 45, 80, 0.08);
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(23, 45, 80, 0.14);
+}
+
+.item h2 {
+  font-size: 1.35rem;
+  line-height: 1.4;
+  color: var(--azul-escuro);
+  text-align: center;
+  margin: 5px 0 18px;
+  padding: 0;
+  border: none;
+}
+
+.item img {
+  display: block;
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Responsividade */
+
+@media (max-width: 900px) {
+  .itens {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 25px 20px 55px;
+  }
+}
+
+@media (max-width: 600px) {
+  .servicos {
+    margin: 50px auto 20px;
+    padding: 0 18px;
+  }
+
+  .itens {
+    grid-template-columns: 1fr;
+    padding: 20px 18px 45px;
+    gap: 20px;
+  }
+
+  .item img {
+    height: 250px;
+  }
+}
+
+/* Tema escuro */
+
+main.dark .servicos h1 {
+  color: #f1f5f9;
+}
+
+main.dark .itens {
+  background-color: #101c2e;
+}
+
+main.dark .item {
+  background-color: #172d50;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+main.dark .item h2 {
+  color: #f1f5f9;
+}
+
+main.dark .item:hover {
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.3);
+}
+
+
+/* Inverter posição da imagem na seção Sobre */
+
+.sobre {
+  flex-direction: row-reverse;
+}
+
+/* No celular, manter texto antes da imagem */
+
+@media (max-width: 768px) {
+  .sobre {
+    flex-direction: column;
+  }
+}
+
+
+/* Melhorias dos cards no tema escuro */
+
+main.dark .itens {
+  background-color: #101c2e;
+}
+
+main.dark .itens .item {
+  background-color: #1c3558;
+  border: 1px solid #29476f;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+}
+
+main.dark .itens .item h2 {
+  color: #f8fafc;
+}
+
+main.dark .itens .item:hover {
+  background-color: #223e65;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+}
+
+/* Remover fundo cinza da seção de serviços */
+
+.itens {
+  background-color: #ffffff;
+}
 
 
 /* black-normal: #232224*/
