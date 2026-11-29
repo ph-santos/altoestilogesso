@@ -1113,8 +1113,8 @@ body:has(main.dark) #btn-mobile {
   min-width: 0;
   margin: 0;
   padding: 18px;
-  background-color: var(--branco);
-  border: none;
+  background-color: #E8E8E8;
+  border: 1px solid #DADADA;
   border-radius: 14px;
   box-shadow: 0 8px 25px rgba(23, 45, 80, 0.08);
   overflow: hidden;
@@ -1176,23 +1176,6 @@ main.dark .servicos h1 {
   color: #f1f5f9;
 }
 
-main.dark .itens {
-  background-color: #101c2e;
-}
-
-main.dark .item {
-  background-color: #172d50;
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
-}
-
-main.dark .item h2 {
-  color: #f1f5f9;
-}
-
-main.dark .item:hover {
-  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.3);
-}
-
 
 /* Inverter posição da imagem na seção Sobre */
 
@@ -1216,13 +1199,13 @@ main.dark .itens {
 }
 
 main.dark .itens .item {
-  background-color: #1c3558;
-  border: 1px solid #29476f;
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+  background-color: #2B527D;
+  border: 1px solid #3C6591;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.22);
 }
 
 main.dark .itens .item h2 {
-  color: #f8fafc;
+  color: #FFFFFF;
 }
 
 main.dark .itens .item:hover {
@@ -1235,6 +1218,420 @@ main.dark .itens .item:hover {
 .itens {
   background-color: #ffffff;
 }
+
+
+/* =================================
+   FORMULÁRIOS DE ORÇAMENTO E AGENDAMENTO
+================================= */
+
+.formularios-container {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  padding: 70px 6%;
+  background-color: #F5F5F2;
+  align-items: start;
+}
+
+/* Cards */
+
+.formularios-container .orcamento,
+.formularios-container .agendamento {
+  background-color: #FFFFFF;
+  padding: 35px;
+  border: 1px solid #E2E5EA;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(23, 45, 80, 0.07);
+  text-align: left;
+}
+
+/* Títulos */
+
+.formularios-container h1 {
+  color: #172D50;
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+  text-align: left;
+}
+
+/* Descrição */
+
+.formularios-container .agendamento p {
+  color: #64748B;
+  margin-bottom: 25px;
+}
+
+/* Formulários */
+
+.formularios-container form {
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+  margin: 0;
+}
+
+/* Labels */
+
+.formularios-container label {
+  color: #334155;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+/* Campos */
+
+.formularios-container input,
+.formularios-container select {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #D5DCE5;
+  border-radius: 8px;
+  background-color: #FFFFFF;
+  color: #172D50;
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+/* Destaque ao selecionar um campo */
+
+.formularios-container input:focus,
+.formularios-container select:focus {
+  border-color: #245B91;
+  box-shadow: 0 0 0 3px rgba(36, 91, 145, 0.12);
+}
+
+/* Botões */
+
+.formularios-container button {
+  margin-top: 15px;
+  padding: 14px 20px;
+  background-color: #245B91;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.formularios-container button:hover {
+  background-color: #172D50;
+  transform: translateY(-2px);
+}
+
+/* Resultado do orçamento */
+
+.formularios-container .resultado-orcamento {
+  background-color: #F1F4F8;
+  color: #172D50;
+  border: 1px solid #E2E5EA;
+}
+
+/* Tema escuro */
+
+main.dark .formularios-container {
+  background-color: #101c2e;
+}
+
+main.dark .formularios-container .orcamento,
+main.dark .formularios-container .agendamento {
+  background-color: #172A45;
+  border-color: #304766;
+}
+
+main.dark .formularios-container h1 {
+  color: #FFFFFF;
+}
+
+main.dark .formularios-container .agendamento p {
+  color: #C3D0E0;
+}
+
+main.dark .formularios-container label {
+  color: #E2EAF4;
+}
+
+main.dark .formularios-container input,
+main.dark .formularios-container select {
+  background-color: #243B5B;
+  border-color: #405978;
+  color: #FFFFFF;
+}
+
+main.dark .formularios-container input::placeholder {
+  color: #B6C4D6;
+}
+
+main.dark .formularios-container .resultado-orcamento {
+  background-color: #243B5B;
+  color: #FFFFFF;
+  border-color: #405978;
+}
+
+
+/* Ajustes dos formulários no tema escuro */
+
+main.dark .formularios-container #formOrcamento,
+main.dark .formularios-container #formAgendamento {
+  background-color: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+main.dark .formularios-container label {
+  color: #F2F5FA;
+}
+
+main.dark .formularios-container input,
+main.dark .formularios-container select {
+  background-color: #243B5B;
+  border: 1px solid #405978;
+  color: #FFFFFF;
+}
+
+
+
+
+/* Responsividade */
+
+@media (max-width: 800px) {
+  .formularios-container {
+    grid-template-columns: 1fr;
+    padding: 40px 5%;
+    gap: 25px;
+  }
+
+  .formularios-container .orcamento,
+  .formularios-container .agendamento {
+    padding: 25px;
+  }
+}
+
+/* Organização dos formulários */
+
+.formularios-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 35px;
+  padding: 70px 20px;
+  background-color: #EAF1F8;
+}
+
+/* Largura dos cards */
+
+.formularios-container .orcamento,
+.formularios-container .agendamento {
+  width: 100%;
+  max-width: 900px;
+}
+
+
+/* Textos dos formulários no tema escuro */
+
+main.dark .formularios-container #formOrcamento label,
+main.dark .formularios-container #formAgendamento label {
+  color: #F2F5FA !important;
+}
+
+main.dark .formularios-container #formOrcamento,
+main.dark .formularios-container #formAgendamento {
+  color: #F2F5FA;
+}
+
+main.dark .formularios-container input,
+main.dark .formularios-container select {
+  color: #FFFFFF !important;
+}
+
+main.dark .formularios-container input::placeholder {
+  color: #B6C4D6;
+}
+
+
+/* Layout dos formulários */
+
+
+.formularios-container {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 28px;
+
+  width: 90%;
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0;
+
+  background: transparent;
+}
+
+
+
+.formularios-container .orcamento,
+.formularios-container .agendamento {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 30px;
+  box-sizing: border-box;
+
+  background-color: #F0F3F7;
+  border: 1px solid #DCE3EC;
+  border-radius: 16px;
+
+  box-shadow: 0 8px 24px rgba(23, 45, 80, 0.07);
+}
+
+
+
+/* Responsividade dos formulários */
+
+@media (max-width: 800px) {
+  .formularios-container {
+    grid-template-columns: 1fr;
+    width: 90%;
+    gap: 24px;
+  }
+}
+
+
+
+/* Seção Qualidade */
+
+.qualidade {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+
+  width: 90%;
+  max-width: 1100px;
+  margin: 80px auto;
+}
+
+.qualidade-item {
+  padding: 32px 26px;
+  background-color: #F0F3F7;
+  border: 1px solid #DCE3EC;
+  border-radius: 16px;
+
+  box-shadow: 0 8px 24px rgba(23, 45, 80, 0.06);
+
+  transition: transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.qualidade-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(23, 45, 80, 0.12);
+}
+
+.qualidade-item i {
+  display: block;
+  margin-bottom: 20px;
+  color: #245B91;
+  font-size: 32px;
+}
+
+.qualidade-item h2 {
+  margin-bottom: 14px;
+  color: #172D50;
+  font-size: 23px;
+}
+
+.qualidade-item h2::before {
+  content: none;
+}
+
+.qualidade-item p {
+  color: #526174;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* Tema escuro */
+main.dark .qualidade-item:hover {
+  background-color: #223e65;
+}
+
+
+main.dark .qualidade-item {
+  background-color: #2B527D;
+  border-color: #304D70;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+main.dark .qualidade-item h2 {
+  color: #F1F5F9;
+}
+
+main.dark .qualidade-item p {
+  color: #C7D5E5;
+}
+
+main.dark .qualidade-item i {
+  color: #72A9E0;
+}
+
+/* Responsividade */
+
+@media (max-width: 800px) {
+  .qualidade {
+    grid-template-columns: 1fr;
+    max-width: 550px;
+    gap: 20px;
+  }
+}
+
+
+/* Separação entre serviços e formulários */
+main .formularios-container {
+  position: relative;
+  margin-top: 110px;
+  padding-top: 65px;
+}
+
+main .formularios-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(to right,
+      transparent,
+      #2c70ff 10%,
+      #2c70ff 90%,
+      transparent);
+}
+
+/* Separação entre formulários e qualidade */
+main #qualidade {
+  position: relative;
+  margin-top: 100px;
+  padding-top: 65px;
+}
+
+main #qualidade::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(to right,
+      transparent,
+      #2c70ff 10%,
+      #2c70ff 90%,
+      transparent);
+}
+
 
 
 /* black-normal: #232224*/
