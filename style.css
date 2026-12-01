@@ -349,85 +349,6 @@ main {
   color: #7c7c7c;
 }
 
-/* Form */
-.form-wrapper {
-  background-color: #f7f7f7;
-  padding: 20px 0;
-}
-
-.form-wrapper h1 {
-  font-size: 3em;
-  margin: 0 10px 60px 10px;
-  text-align: center;
-}
-
-.form-wrapper form {
-  width: 50%;
-  margin: 0 auto;
-  padding: 10px;
-  box-shadow: 0 4px 8px #999;
-  background-color: #ffffff;
-  border-radius: 5px;
-}
-
-.form-wrapper form input,
-textarea {
-  width: 100%;
-  padding: 10px;
-  margin-bottom: 1em;
-  font: 1em sans-serif;
-  border: 1px solid #999;
-  border-radius: 5px;
-}
-
-.form-wrapper form textarea {
-  height: 125px;
-}
-
-.form-wrapper form label {
-  font-weight: bold;
-  padding-bottom: 5px;
-  display: inline-block;
-}
-
-.form-wrapper form .submit-button {
-  background-color: #2c70ff;
-  color: #ffffff;
-  cursor: pointer;
-}
-
-.form-wrapper form .submit-button:active {
-  background-color: #2c6fff98;
-}
-
-@media (max-width: 999px) {
-  .form-wrapper {
-    padding: 20px 10px;
-  }
-
-  .form-wrapper form {
-    width: 70%;
-    transition:
-      width 0.3s,
-      height 0.3s;
-    transition-timing-function: ease;
-  }
-}
-
-@media (max-width: 780px) {
-  .form-wrapper {
-    padding: 20px 10px;
-  }
-
-  .form-wrapper form {
-    width: 100%;
-    transition:
-      width 0.3s,
-      height 0.3s;
-    transition-timing-function: ease;
-  }
-}
-
 /* Footer */
 
 .footer {
@@ -606,7 +527,7 @@ main.dark .orcamento form label {
 .orcamento .submit-button {
   margin-top: 20px;
   padding: 10px 20px;
-  background-color: #00a859;
+  background-color: #245B91;
   color: white;
   border: none;
   border-radius: 5px;
@@ -614,7 +535,7 @@ main.dark .orcamento form label {
 }
 
 .orcamento .submit-button:hover {
-  background-color: #008f4b;
+  background-color: #172D50;
 }
 
 .resultado-orcamento {
@@ -1630,6 +1551,313 @@ main #qualidade::before {
       #2c70ff 10%,
       #2c70ff 90%,
       transparent);
+}
+
+
+/* Modernização do formulário de e-mail */
+
+.form-wrapper {
+  background-color: #F5F5F2;
+  padding: 80px 20px;
+}
+
+.form-wrapper h1 {
+  color: #172D50;
+  font-size: 2.3em;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.form-wrapper form {
+  width: 90%;
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 35px;
+  background-color: #FFFFFF;
+  border: 1px solid #DCE3EC;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(23, 45, 80, 0.08);
+}
+
+.form-wrapper form label {
+  color: #172D50;
+  margin-bottom: 8px;
+}
+
+.form-wrapper form input:not([type="submit"]),
+.form-wrapper form textarea {
+  width: 100%;
+  padding: 13px 15px;
+  margin-bottom: 20px;
+  font-family: var(--general-font);
+  font-size: 16px;
+  border: 1px solid #DCE3EC;
+  border-radius: 8px;
+  background-color: #F8FAFC;
+  outline: none;
+}
+
+.form-wrapper form input:focus,
+.form-wrapper form textarea:focus {
+  border-color: #245B91;
+}
+
+.form-wrapper form textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.form-wrapper form .submit-button {
+  padding: 13px;
+  background-color: #245B91;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  font-family: var(--general-font);
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+.form-wrapper form .submit-button:hover {
+  background-color: #172D50;
+}
+
+/* Tema escuro */
+main.dark .form-wrapper {
+  background-color: #101c2e;
+}
+
+main.dark .form-wrapper form .submit-button:hover {
+  background-color: #345ea1;
+}
+
+main.dark .form-wrapper h1 {
+  color: #F1F5F9;
+}
+
+main.dark .form-wrapper form {
+  background-color: #1B3555;
+  border-color: #304D70;
+}
+
+main.dark .form-wrapper form label {
+  color: #F1F5F9;
+}
+
+main.dark .form-wrapper form input:not([type="submit"]),
+main.dark .form-wrapper form textarea {
+  background-color: #243B5B;
+  border-color: #3C5879;
+  color: #FFFFFF;
+}
+
+main.dark .form-wrapper form input::placeholder,
+main.dark .form-wrapper form textarea::placeholder {
+  color: #B6C4D6;
+}
+
+@media (max-width: 600px) {
+  .form-wrapper {
+    padding: 60px 15px;
+  }
+
+  .form-wrapper h1 {
+    font-size: 1.8em;
+  }
+
+  .form-wrapper form {
+    padding: 25px 20px;
+  }
+}
+
+
+/* Separador entre formulário de e-mail e rodapé */
+
+.form-wrapper {
+  position: relative;
+}
+
+.form-wrapper::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(to right,
+      transparent,
+      #2c70ff 10%,
+      #2c70ff 90%,
+      transparent);
+}
+
+/* Formulários com seleção por abas */
+
+.formularios-container {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+}
+
+.formularios-opcoes {
+  grid-column: 1;
+  grid-row: 1;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+  position: relative;
+  z-index: 5;
+}
+
+.formulario-painel {
+  grid-column: 1;
+  grid-row: 2;
+  width: 90%;
+  max-width: 800px;
+  margin: 0 auto;
+  border-radius: 16px;
+  display: none;
+}
+
+/* Somente o formulário selecionado aparece */
+.formulario-painel.ativo {
+  display: block;
+  animation: aparecerFormulario 0.3s ease;
+}
+
+/* Animação de entrada */
+@keyframes aparecerFormulario {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Ajuste para celular */
+@media (max-width: 600px) {
+  .formularios-opcoes {
+    gap: 8px;
+  }
+
+  .formulario-painel {
+    width: 94%;
+  }
+}
+
+/* Tema escuro */
+main.dark .opcao-formulario {
+  background-color: #1B3555;
+  color: #DCEBFA;
+  border-color: #527BA5;
+}
+
+main.dark .opcao-formulario.ativo {
+  background-color: #245B91;
+  color: #FFFFFF;
+}
+
+main.dark .opcao-formulario:hover {
+  background-color: #2B527D;
+}
+
+/* Cartões no tema escuro */
+main.dark .formulario-painel {
+  background-color: #172A45;
+  border: 1px solid #304D70;
+}
+
+/* Ajustes para telas pequenas */
+@media (max-width: 600px) {
+  .formularios-opcoes {
+    gap: 8px;
+  }
+
+  .opcao-formulario {
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+
+  .formulario-painel {
+    width: 94%;
+  }
+}
+
+/* Área de transição dos formulários */
+
+.formularios-paineis {
+  width: 100%;
+  overflow: hidden;
+  height: auto;
+  transition: height 0.45s ease-in-out;
+}
+
+.formulario-painel {
+  width: 90%;
+  max-width: 800px;
+  margin: 0 auto;
+  display: none;
+  opacity: 0;
+  transform: translateY(12px);
+}
+
+.formulario-painel.ativo {
+  display: block;
+  animation: entradaFormulario 0.4s ease forwards;
+}
+
+@keyframes entradaFormulario {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.form-wrapper form .submit-button {
+  width: 100%;
+  padding: 14px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  display: block;
+}
+
+/* Menu mobile no tema escuro */
+
+body.dark .menu-bg {
+  background-color: #172A45;
+}
+
+/* Fundo do menu aberto */
+body.dark #nav.active #menu-list {
+  background-color: #101c2e;
+}
+
+/* Links do menu */
+body.dark #nav.active #menu-list a {
+  color: #F1F5F9;
+  border-bottom-color: #304D70;
+}
+
+/* Área do botão de tema */
+body.dark #nav.active #menu-list .dark-theme {
+  border-bottom-color: #304D70;
+}
+
+/* Botão de abrir/fechar */
+body.dark #btn-mobile {
+  color: #F1F5F9;
 }
 
 

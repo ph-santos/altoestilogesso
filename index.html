@@ -114,60 +114,61 @@
         </section>
 
         <div class="formularios-container">
-            <section class="orcamento" id="orcamento">
-                <h1>Simule seu Orçamento</h1>
-                <form id="formOrcamento">
-                    <label for="tipoServico">Tipo de Serviço:</label>
-                    <select id="tipoServico" required>
-                        <option value="">Selecione</option>
-                        <option value="forro">Forro de gesso</option>
-                        <option value="sanca">Sanca</option>
-                        <option value="moldura">Moldura decorativa</option>
-                        <option value="bandeja">Bandeja de luz indireta</option>
-                        <option value="RodaTeto">Roda Teto</option>
-                    </select>
+            <div class="formularios-opcoes">
+                <button type="button" class="opcao-formulario ativo" data-formulario="orcamento">
+                    Simular orçamento
+                </button>
 
-                    <label for="metragem">Área aproximada (m²):</label>
-                    <input type="number" id="metragem" placeholder="Ex: 25" min="1" required />
+                <button type="button" class="opcao-formulario" data-formulario="agendamento">
+                    Agendar visita
+                </button>
+            </div>
 
-                    <label for="local">Cidade/Bairro:</label>
-                    <input type="text" id="local" placeholder="Ex: Jardim Limoeiro" required />
-
-                    <button type="submit" class="submit-button">Calcular Orçamento</button>
-                </form>
-
-                <div id="resultado" class="resultado-orcamento"></div>
-            </section>
-
-            <section class="agendamento" id="agendamento">
-                <h1>Agende uma Visita</h1>
-                <p>Escolha um dia e horário para orçamento presencial.</p>
-
-                <form id="formAgendamento">
-                    <label for="nome">Nome:</label>
-                    <input type="text" id="nome" placeholder="Seu nome" required />
-
-                    <label for="telefone">Telefone:</label>
-                    <input type="text" id="telefone" placeholder="Seu WhatsApp" required />
-
-                    <label for="data">Data:</label>
-                    <input type="date" id="data" required />
-
-                    <label for="hora">Horário:</label>
-                    <input type="time" id="hora" required />
-
-                    <label for="servico">Tipo de serviço:</label>
-                    <select id="servico" required>
-                        <option value="">Selecione</option>
-                        <option value="forro de gesso">Forro de gesso</option>
-                        <option value="sanca">Sanca</option>
-                        <option value="moldura">Moldura</option>
-                        <option value="bandeja de luz">Bandeja de luz</option>
-                    </select>
-
-                    <button type="submit">Agendar pelo WhatsApp</button>
-                </form>
-            </section>
+            <div class="formularios-paineis">
+                <section class="orcamento formulario-painel ativo" id="orcamento">
+                    <h1>Simule seu Orçamento</h1>
+                    <form id="formOrcamento">
+                        <label for="tipoServico">Tipo de Serviço:</label>
+                        <select id="tipoServico" required>
+                            <option value="">Selecione</option>
+                            <option value="forro">Forro de gesso</option>
+                            <option value="sanca">Sanca</option>
+                            <option value="moldura">Moldura decorativa</option>
+                            <option value="bandeja">Bandeja de luz indireta</option>
+                            <option value="RodaTeto">Roda Teto</option>
+                        </select>
+                        <label for="metragem">Área aproximada (m²):</label>
+                        <input type="number" id="metragem" placeholder="Ex: 25" min="1" required />
+                        <label for="local">Cidade/Bairro:</label>
+                        <input type="text" id="local" placeholder="Ex: Jardim Limoeiro" required />
+                        <button type="submit" class="submit-button">Calcular Orçamento</button>
+                    </form>
+                    <div id="resultado" class="resultado-orcamento"></div>
+                </section>
+                <section class="agendamento formulario-painel" id="agendamento">
+                    <h1>Agende uma Visita</h1>
+                    <p>Escolha um dia e horário para orçamento presencial.</p>
+                    <form id="formAgendamento">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" placeholder="Seu nome" required />
+                        <label for="telefone">Telefone:</label>
+                        <input type="text" id="telefone" placeholder="Seu WhatsApp" required />
+                        <label for="data">Data:</label>
+                        <input type="date" id="data" required />
+                        <label for="hora">Horário:</label>
+                        <input type="time" id="hora" required />
+                        <label for="servico">Tipo de serviço:</label>
+                        <select id="servico" required>
+                            <option value="">Selecione</option>
+                            <option value="forro de gesso">Forro de gesso</option>
+                            <option value="sanca">Sanca</option>
+                            <option value="moldura">Moldura</option>
+                            <option value="bandeja de luz">Bandeja de luz</option>
+                        </select>
+                        <button type="submit">Agendar pelo WhatsApp</button>
+                    </form>
+                </section>
+            </div>
         </div>
 
 
