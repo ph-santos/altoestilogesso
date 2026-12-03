@@ -1,32 +1,51 @@
 # Alto Estilo Gesso & Decorações  
 [![NPM](https://img.shields.io/npm/l/react)](https://github.com/ph-santos/exemplo-readme/blob/main/LICENCE) 
 
-# Sobre o projeto
+Landing page desenvolvida para a empresa **Alto Estilo Gesso & Decorações**, com o objetivo de apresentar seus serviços, facilitar o contato com clientes e oferecer recursos para solicitação de orçamentos e agendamento de visitas.
 
-## Link do projeto: https://ph-santos.github.io/altoestilogesso/
-Esse projeto consiste em um página feita com HTML, CSS e JavaScript para a visualização dos serviços e contato com a empresa Alto Estilo Gesso & Decorações. O site e responsivo com funcionalidade como tema escuro, menu mobile, um botão para ir direto ao Whatssapp, um formulário para envio de email usando a ferramenta Static forms (Integra formulários HTML facilmente sem qualquer código do servidor) e um Sistema de Orçamento Oline.
-## Layout mobile
-![Mobile 1](https://github.com/ph-santos/site_altoestilogesso/blob/main/assets/img/mobile_claro.png)
-![Mobile 2](https://github.com/ph-santos/site_altoestilogesso/blob/main/assets/img/mobile_escuro.png)
-![Mobile 3](https://github.com/ph-santos/site_altoestilogesso/blob/main/assets/img/menu_mobile.png)
+## Acesse o projeto
 
+[Visualizar site](https://ph-santos.github.io/altoestilogesso/)
 
-## Layout web
-![Web 1](https://github.com/ph-santos/site_altoestilogesso/blob/main/assets/img/pc_claro.png)
-![Web 2](https://github.com/ph-santos/site_altoestilogesso/blob/main/assets/img/pc_escuro.png)
+## Sobre o projeto
 
+O projeto consiste em uma landing page responsiva, desenvolvida com HTML, CSS e JavaScript.
 
-## Sistema de Orçamento
-![Orcamento 1](https://github.com/ph-santos/altoestilogesso/blob/main/assets/img/Foto1.png)
-![Orcamento 2](https://github.com/ph-santos/altoestilogesso/blob/main/assets/img/Foto2.png)
+A proposta é proporcionar uma experiência de navegação moderna e intuitiva, apresentando os serviços da empresa e facilitando a comunicação entre a empresa e seus clientes.
 
+A reformulação visual buscou modernizar a identidade do site, utilizando tons de azul, azul-marinho, branco e cores neutras.
 
-# Tecnologias utilizadas
-## Front end
-- HTML / CSS / JavaScript 
+## Funcionalidades
 
-# Autor
+- Layout responsivo para computadores e dispositivos móveis.
+- Menu de navegação adaptado para telas pequenas.
+- Alternância entre tema claro e tema escuro.
+- Apresentação dos serviços oferecidos pela empresa.
+- Sistema de orçamento online.
+- Agendamento de visitas.
+- Alternância entre os formulários com transição suave.
+- Formulário de contato por e-mail integrado ao StaticForms.
+- Botão de acesso direto ao WhatsApp.
 
-Pedro Henrique dos Santos Camara
+## Tecnologias utilizadas
 
-https://www.linkedin.com/in/dev-pedro-henrique/
+- HTML5
+- CSS3
+- JavaScript
+
+## Layout
+
+### Versão desktop
+![Web 1](https://github.com/ph-santos/altoestilogesso/blob/main/assets/img/nvo-site-pc.png)
+![Web 2](https://github.com/ph-santos/altoestilogesso/blob/main/assets/img/novo-site-escuro-pc.png)
+
+### Versão mobile
+![Mobile 1](https://github.com/ph-santos/altoestilogesso/blob/main/assets/img/novo-site-mobile.png)
+![Mobile 2](https://github.com/ph-santos/altoestilogesso/blob/main/assets/img/novo-site-escuro-mobile.png)
+![Mobile 3](https://github.com/ph-santos/altoestilogesso/blob/main/assets/img/novo-site-menu-mobile.png)
+
+## Autor
+
+**Pedro Henrique dos Santos Camara**
+
+[LinkedIn](https://www.linkedin.com/in/dev-pedro-henrique/)
